@@ -1,6 +1,6 @@
 # Solar capture and direct detection limits for a finite-mass scattering mediator
 
-Data for \ph{Solar Capture versus Direct Detection with a Light Mediator}, G. Tomar, arXiv:\ph{2612.xxxx}.
+Data for "Solar Capture versus Direct Detection with a Light Mediator", G. Tomar, arXiv:2612.xxxx.
 
 The paper extends arXiv:2203.04210 to a light scattering mediator. It combines the LZ and PICO-60 direct detection constraints with the IceCube 2025 data on solar dark matter annihilation (channels $\tau^+\tau^-$, $W^+W^-$ and $b\bar b$). One NREFT operator is switched on at a time, with independent proton and neutron couplings.
 
@@ -13,7 +13,7 @@ The paper extends arXiv:2203.04210 to a light scattering mediator. It combines t
 | `data/icecube25_annihilation_rate_{tautau,ww,bb}.txt` | IceCube 2025 limits on $\Gamma_{\rm ann}$ for $\tau^+\tau^-$, $W^+W^-$ and $b\bar b$, calculated from the published 90% CL limit on the spin-dependent dark matter-proton cross section, with $\Gamma_{\rm ann}=C_\odot/2$ |
 | `cmax_checker.py` | `cmax(op, coupling, exp, mchi, mphi, channel)` returns $c^{\max}$ for any $m_\chi$ and $m_\phi$ |
 
-The three `icecube25_annihilation_rate_*.txt` files have the columns \ph{$m_\chi$ (GeV), $\Gamma_{\rm ann}^{\rm lim}$ (s$^{-1}$)}. The `nan` entries of the $W^+W^-$ table mark masses below about 100 GeV, where the limit is not available.
+The three `icecube25_annihilation_rate_*.txt` files have the columns $m_\chi$ (GeV) and $\Gamma_{\rm ann}^{\rm lim}$ (s$^{-1}$). The `nan` entries of the $W^+W^-$ table mark masses below about 100 GeV, where the limit is not available.
 
 ## Limits: `data/cmax_o{op}.npz`
 
@@ -47,11 +47,11 @@ The 28 indices are the isospin-basis couplings $(c^0, c^1)$ of the operators OPS
 
 $$N^{\rm sig}_{\mathcal{E}}(\boldsymbol{c}) = \boldsymbol{c}^{T}\,\mathbb{N}_{\mathcal{E}}\,\boldsymbol{c},$$
 
-where $\mathbb{N}_{\mathcal{E}}$ is the matrix stored in `matrix` (Eq. \ph{eq:nsig} of the paper, where $\boldsymbol{c}$ is written in the proton-neutron basis; the matrices here are in the isospin basis).
+where $\mathbb{N}_{\mathcal{E}}$ is the matrix stored in `matrix`. In the paper, this quadratic form is given in the section on the rates as quadratic forms, where $\boldsymbol{c}$ is written in the proton-neutron basis; the matrices here are in the isospin basis.
 
 $\mathbb{N}_{\mathcal{E}}$ is the full $28\times28$ matrix, so it includes the interference terms between different operators.
 
-The matrices are computed for couplings in units of $\mathrm{GeV}^{-2}$, so $N^{\rm sig}_{\mathcal{E}}$ is the number of events (the capture rate for the Sun, in $\mathrm{s}^{-1}$) for couplings given in $\mathrm{GeV}^{-2}$. The $\chi^2$ coefficients of each experiment and the IceCube limits $\Gamma_{\rm ann}^{\rm lim}(m_\chi)$ for the three channels are given in Section \ph{2.3} and Appendix \ph{A} of the paper.
+The matrices are computed for couplings in units of $\mathrm{GeV}^{-2}$, so $N^{\rm sig}_{\mathcal{E}}$ is the number of events (the capture rate for the Sun, in $\mathrm{s}^{-1}$) for couplings given in $\mathrm{GeV}^{-2}$. The $\chi^2$ coefficients of each experiment and the IceCube limits $\Gamma_{\rm ann}^{\rm lim}(m_\chi)$ for the three channels are given in the section on the experimental $\chi^2$ and in the appendix on the experimental inputs of the paper.
 
 ## Usage
 
@@ -67,6 +67,6 @@ Interpolation is in $\log_{10} m_\chi$, $\log_{10} m_\phi$ and $\log_{10} c^{\ma
 
 ## Citation
 
-If you use these results, please cite arXiv:\ph{2612.xxx}.
+If you use these results, please cite arXiv:2612.xxxx.
 
-Contact: \ph{tomarphysics@gmail.com}
+Contact: tomarphysics@gmail.com
