@@ -2,7 +2,7 @@
 
 Data for "Solar Capture versus Direct Detection with a Light Mediator", G. Tomar, arXiv:2612.xxxx.
 
-The paper extends arXiv:2203.04210 to a light scattering mediator. It combines the LZ and PICO-60 direct detection constraints with the IceCube 2025 data on solar dark matter annihilation (channels $\tau^+\tau^-$, $W^+W^-$ and $b\bar b$). One NREFT operator is switched on at a time, with independent proton and neutron couplings.
+The paper extends arXiv:2203.04210 to a light scattering mediator, in the non-relativistic effective field theory (NREFT) framework. It combines the LZ and PICO-60 direct detection constraints with the IceCube 2025 data on solar dark matter annihilation (channels $\tau^+\tau^-$, $W^+W^-$ and $b\bar b$). One NREFT operator is switched on at a time, with independent proton and neutron couplings.
 
 ## Files
 
@@ -38,7 +38,7 @@ $c^{\max}$ is the 90% CL upper limit on $|c|$ in units of $\mathrm{GeV}^{-2}$. T
 
 ## Matrices
 
-`matrices_lz.npz`, `matrices_pico.npz` and `matrices_sun.npz` contain the matrices $`\mathbb{N}_{\mathcal{E}}`$ computed with [WimPyDD](https://wimpydd.hepforge.org) (direct detection, arXiv:2106.06207) and [WimPyC](https://wimpydd.hepforge.org) (solar capture, arXiv:2510.21185, included in WimPyDD from version 2.0.0), for dark matter of spin 1/2, including the weight $`m_\phi^4/(q^2+m_\phi^2)^2`$.
+`matrices_lz.npz`, `matrices_pico.npz` and `matrices_sun.npz` contain the matrices $`\mathbb{N}_{\mathcal{E}}`$ computed with [WimPyDD](https://wimpydd.hepforge.org) (direct detection, arXiv:2106.06207) and [WimPyC](https://wimpydd.hepforge.org) (solar capture, arXiv:2510.21185), for dark matter of spin 1/2, including the weight $`m_\phi^4/(q^2+m_\phi^2)^2`$.
 
 - `matrix`: shape (n_bins, n_mchi, n_mphi, 28, 28) for LZ (1 bin) and PICO-60 (2 bins), and (n_mchi, n_mphi, 28, 28) for the Sun.
 - `mchi`, `mphi`: the grids (the same as in the limit files).
@@ -49,11 +49,11 @@ The 28 indices are the isospin-basis couplings $(c^0, c^1)$ of the operators OPS
 N^{\rm sig}_{\mathcal{E}}(\boldsymbol{c}) = \boldsymbol{c}^{T}\,\mathbb{N}_{\mathcal{E}}\,\boldsymbol{c},
 ```
 
-where $`\mathbb{N}_{\mathcal{E}}`$ is the matrix stored in `matrix`. In the paper, this quadratic form is given in the section on the rates as quadratic forms, where $\boldsymbol{c}$ is written in the proton-neutron basis; the matrices here are in the isospin basis.
+where $`\mathbb{N}_{\mathcal{E}}`$ is the matrix stored in `matrix`. In the paper, $\boldsymbol{c}$ is written in the proton-neutron basis, while the matrices here are in the isospin basis.
 
 $`\mathbb{N}_{\mathcal{E}}`$ is the full $28\times28$ matrix, so it includes the interference terms between different operators.
 
-The matrices are computed for couplings in units of $\mathrm{GeV}^{-2}$, so $`N^{\rm sig}_{\mathcal{E}}`$ is the number of events (the capture rate for the Sun, in $\mathrm{s}^{-1}$) for couplings given in $\mathrm{GeV}^{-2}$. The $\chi^2$ coefficients of each experiment and the IceCube limits $`\Gamma_{\rm ann}^{\rm lim}(m_\chi)`$ for the three channels are given in the section on the experimental $\chi^2$ and in the appendix on the experimental inputs of the paper.
+The matrices are computed for couplings in units of $\mathrm{GeV}^{-2}$, so $`N^{\rm sig}_{\mathcal{E}}`$ is the number of events (the capture rate for the Sun, in $\mathrm{s}^{-1}$) for couplings given in $\mathrm{GeV}^{-2}$. The $\chi^2$ coefficients of each experiment and the IceCube limits $`\Gamma_{\rm ann}^{\rm lim}(m_\chi)`$ for the three channels are described in the paper.
 
 ## Usage
 
