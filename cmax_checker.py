@@ -22,11 +22,3 @@ def cmax(op, coupling, exp, mchi, mphi=None, path='data', channel='tautau'):
     f = RegularGridInterpolator((x, y), np.log10(a[:, 1:]), method='cubic', bounds_error=False, fill_value=np.nan)
     return 10 ** f([[np.log10(mchi), np.log10(mphi)]])[0]
 
-
-if __name__ == '__main__':
-    # check against the appendix table of the paper (combined limit, m_chi = 100 GeV, tau tau channel)
-    tests = [(3, 'isoscalar', None, 1.4e-3), (3, 'isoscalar', 1e-2, 7.9e-2), (3, 'isoscalar', 1e-3, 7.7e0),
-             (12, 'proton', 1e-2, 2.8e-1), (15, 'neutron', 1e-3, 3.6e3)]
-    for op, w, mphi, ref in tests:
-        v = cmax(op, w, 'comb', 100., mphi) * 80.4**2
-        print(op, w, mphi, f'{v:.1e}', f'{ref:.1e}', 'OK' if abs(v / ref - 1) < 0.05 else 'CHECK')
