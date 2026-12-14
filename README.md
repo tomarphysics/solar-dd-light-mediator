@@ -1,6 +1,6 @@
 # Solar capture and direct detection limits for a finite-mass scattering mediator
 
-Data for "Solar Capture versus Direct Detection with a Light Mediator", G. Tomar, arXiv:2612.xxxx.
+Data for "Solar Capture versus Direct Detection with a Light Mediator", arXiv:2612.xxxx.
 
 The paper extends arXiv:2203.04210 to a light scattering mediator, in the non-relativistic effective field theory (NREFT) framework. It combines the LZ and PICO-60 direct detection constraints with the IceCube 2025 data on solar dark matter annihilation (channels $\tau^+\tau^-$, $W^+W^-$ and $b\bar b$). One NREFT operator is switched on at a time, with independent proton and neutron couplings.
 
@@ -59,6 +59,7 @@ The matrices are computed for couplings in units of $\mathrm{GeV}^{-2}$, so $`N^
 
 ```python
 from cmax_checker import cmax
+
 cmax(1, 'proton', 'comb', 100., 1e-3)                 # O1, proton coupling, combined limit, mchi = 100 GeV, mphi = 1 MeV (tau tau channel by default)
 cmax(4, 'isoscalar', 'lz', 50.)                       # O4, isoscalar, LZ, contact interaction
 cmax(1, 'proton', 'comb', 500., 1e-3, channel='ww')   # O1, proton coupling, combined limit, W+W- channel
