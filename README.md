@@ -1,6 +1,6 @@
 # Solar capture and direct detection limits for a finite-mass scattering mediator
 
-Data for "Solar Capture versus Direct Detection with a Light Mediator", arXiv:2612.xxxx.
+Data for "Solar Capture versus Direct Detection with a Light Mediator", arXiv:2612.21851
 
 The paper extends arXiv:2203.04210 to a light scattering mediator, in the non-relativistic effective field theory (NREFT) framework. It combines the LZ and PICO-60 direct detection constraints with the IceCube 2025 data on solar dark matter annihilation (channels $\tau^+\tau^-$, $W^+W^-$ and $b\bar b$). One NREFT operator is switched on at a time, with independent proton and neutron couplings.
 
@@ -70,6 +70,6 @@ Interpolation is in $`\log_{10} m_\chi`$, $`\log_{10} m_\phi`$ and $`\log_{10} c
 
 ## Citation
 
-If you use these results, please cite arXiv:2612.xxxx.
+If you use these results, please cite arXiv:2612.21851
 
 Contact: tomarphysics@gmail.com
